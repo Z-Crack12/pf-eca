@@ -1,0 +1,7 @@
+# Compiled binary
+pf-eca
+*.o
+*.out
+
+# Sample output (optional - can be kept for demo)
+# events.json
